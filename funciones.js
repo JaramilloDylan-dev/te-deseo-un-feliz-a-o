@@ -5,13 +5,12 @@ const boton = document.getElementById("activarAudio");
 let audioHabilitado = false;
 let cancionActual = null;
 
-// Canciones por sección (0 = primera página, 4 = última)
 const canciones = {
-  0: "Harvey.mp3",                     // Página 1
-  1: "Paradise.mp3",       // Página 2
-  2: "Paradise.mp3",       // Página 3
-  3: "Paradise.mp3",       // Página 4
-  4: "Hes-my-man.mp3"                   // Página 5
+  0: "Harvey.mp3",
+  1: "Paradise.mp3",
+  2: "Paradise.mp3",
+  3: "Paradise.mp3",
+  4: "Hes my man.mp3"   // ← con espacios, igual que el archivo
 };
 
 boton.addEventListener("click", () => {
@@ -26,7 +25,7 @@ function cambiarMusica(nuevaCancion) {
 
   cancionActual = nuevaCancion;
   musica.src = nuevaCancion;
-  musica.volume = 0.50;
+  musica.volume = 0.5;
   musica.play().catch(() => {});
 }
 
