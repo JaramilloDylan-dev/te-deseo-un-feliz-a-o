@@ -1,41 +1,49 @@
 const secciones = [...document.querySelectorAll(".pagina")];
-const reproductor = document.getElementById("reproductor");
+const musica = document.getElementById("musica");
 const boton = document.getElementById("activarAudio");
-let audioHabilitado = false;
-let paginaActiva = null;
-let pausaManual = false;
 
-// Los navegadores suelen exigir un primer toque antes de permitir audio con sonido.
+let audioHabilitado = false;
+let cancionActual = null;
+
+// Canciones por sección (0 = primera página, 4 = última)
+const canciones = {
+  0: "harvey.mp3",                     // Página 1
+  1: "This-side-of-paradise.mp3",       // Página 2
+  2: "This-side-of-paradise.mp3",       // Página 3
+  3: "This-side-of-paradise.mp3",       // Página 4
+  4: "Hes-my-man.mp3"                   // Página 5
+};
+
 boton.addEventListener("click", () => {
   audioHabilitado = true;
-  pausaManual = false;
-  boton.textContent = "Narración activada";
+  boton.textContent = "Música activada";
   boton.classList.add("activado");
-  reproducirSeccionVisible();
+  reproducirMusicaSegunPagina();
 });
 
-function reproducirSeccionVisible() {
-  if (!audioHabilitado || pausaManual) return;
+function cambiarMusica(nuevaCancion) {
+  if (!audioHabilitado || nuevaCancion === cancionActual) return;
+
+  cancionActual = nuevaCancion;
+  musica.src = nuevaCancion;
+  musica.volume = 0.45;
+  musica.play().catch(() => {});
+}
+
+function reproducirMusicaSegunPagina() {
+  if (!audioHabilitado) return;
+
   const centro = window.innerHeight * 0.55;
-  let visible = secciones.find(s => {
+  const visible = secciones.find(s => {
     const r = s.getBoundingClientRect();
     return r.top <= centro && r.bottom >= centro;
   });
-  if (!visible || visible === paginaActiva) return;
 
-  const archivo = visible.dataset.audio;
-  paginaActiva = visible;
-  if (!archivo) return;
+  if (!visible) return;
 
-  reproductor.pause();
-  reproductor.src = archivo;
-  reproductor.currentTime = 0;
-  reproductor.play().catch(() => {
-    boton.textContent = "Toca para permitir la narración";
-    audioHabilitado = false;
-  });
+  const index = secciones.indexOf(visible);
+  cambiarMusica(canciones[index]);
 }
 
-window.addEventListener("scroll", reproducirSeccionVisible, {passive:true});
-window.addEventListener("resize", reproducirSeccionVisible);
-reproductor.addEventListener("ended", () => { /* espera a que el lector avance */ });
+window.addEventListener("scroll", reproducirMusicaSegunPagina, { passive: true });
+window.addEventListener("resize", reproducirMusicaSegunPagina);
