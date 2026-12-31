@@ -28,3 +28,11 @@ main{max-width:760px;margin:auto;padding:20px 18px 60px}
 .cierre span{color:var(--acento);font-size:1.5rem}
 footer{text-align:center;color:var(--suave);font-size:.75rem;padding:30px}
 @media(min-width:700px){.pagina{margin:48px auto}.pagina p{font-size:1.08rem}}
+.imagen-poema{
+  display:block;
+  width:100%;
+  max-width:420px;
+  margin:30px auto 40px;
+  border-radius:8px;
+  box-shadow:0 10px 30px rgba(90,68,56,0.15);
+}
