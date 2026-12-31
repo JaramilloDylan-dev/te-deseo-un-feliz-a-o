@@ -7,10 +7,10 @@ let cancionActual = null;
 
 // Canciones por sección (0 = primera página, 4 = última)
 const canciones = {
-  0: "harvey.mp3",                     // Página 1
-  1: "This-side-of-paradise.mp3",       // Página 2
-  2: "This-side-of-paradise.mp3",       // Página 3
-  3: "This-side-of-paradise.mp3",       // Página 4
+  0: "Harvey.mp3",                     // Página 1
+  1: "Paradise.mp3",       // Página 2
+  2: "Paradise.mp3",       // Página 3
+  3: "Paradise.mp3",       // Página 4
   4: "Hes-my-man.mp3"                   // Página 5
 };
 
@@ -26,7 +26,7 @@ function cambiarMusica(nuevaCancion) {
 
   cancionActual = nuevaCancion;
   musica.src = nuevaCancion;
-  musica.volume = 0.45;
+  musica.volume = 0.50;
   musica.play().catch(() => {});
 }
 
