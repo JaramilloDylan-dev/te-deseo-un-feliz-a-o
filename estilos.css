@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--papel:#f4eee5;--tinta:#43382f;--suave:#8d7968;--acento:#9c715e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:'DM Sans',sans-serif;line-height:1.85}
+.portada{min-height:94svh;padding:70px 24px 45px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 35%,#fffaf2 0%,var(--papel) 70%)}
+.sobrelinea,.numero{font-size:.7rem;letter-spacing:.2em;color:var(--suave);font-weight:600}
+h1{font:500 clamp(3rem,13vw,5.2rem)/1.05 'Playfair Display',serif;margin:24px 0;color:#5a4438}
+h1 em{color:var(--acento);font-weight:500}
+.fecha{letter-spacing:.12em;font-size:.8rem;color:var(--suave);margin:14px 0 34px}
+.comenzar{color:white;background:var(--acento);padding:12px 24px;border-radius:40px;text-decoration:none;font-size:.9rem}
+.comenzar span{margin-left:8px}
+.nota-audio{font-size:.78rem;color:var(--suave);margin:34px 0 8px}
+.boton-audio{border:1px solid #b99b87;background:transparent;color:var(--tinta);padding:10px 18px;border-radius:30px;font:inherit;font-size:.82rem}
+main{max-width:760px;margin:auto;padding:20px 18px 60px}
+.pagina{background:#fffaf3;border:1px solid #e9dfd2;border-radius:5px;padding:clamp(26px,7vw,58px);margin:34px 0;box-shadow:0 12px 35px #5a44380c;scroll-margin-top:18px}
+.pagina p{font-size:1rem;margin:22px 0}
+.pagina h2{font:500 1.8rem 'Playfair Display',serif;color:var(--acento);margin:32px 0 18px}
+.numero{display:block;margin-bottom:28px}
+.saludo{font:italic 2rem 'Playfair Display',serif;color:var(--acento)}
+.remate,.destacado{font-family:'Playfair Display',serif;font-size:1.18rem!important;color:#795849}
+.poema{background:#f8f0e8}
+.versos{margin:42px 0 10px;padding-left:18px;border-left:2px solid #c7a48d}
+.versos p{font:italic 1.05rem/1.8 'Playfair Display',serif;margin:15px 0}
+.morse p{font-size:.9rem;letter-spacing:.08em;overflow-wrap:anywhere}
+.cierre{text-align:center;margin-top:65px;font-family:'Playfair Display',serif}
+.cierre h2{font-size:3rem;margin:0}
+.cierre span{color:var(--acento);font-size:1.5rem}
+footer{text-align:center;color:var(--suave);font-size:.75rem;padding:30px}
+@media(min-width:700px){.pagina{margin:48px auto}.pagina p{font-size:1.08rem}}
