@@ -25,7 +25,7 @@ function cambiarMusica(nuevaCancion) {
 
   cancionActual = nuevaCancion;
   musica.src = nuevaCancion;
-  musica.volume = 0.5;
+  musica.volume = 0.7;
   musica.play().catch(() => {});
 }
 
