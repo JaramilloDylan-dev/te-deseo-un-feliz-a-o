@@ -3,15 +3,15 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--papel);color:var(--tinta);font-family:'DM Sans',sans-serif;line-height:1.85}
-.portada{min-height:94svh;padding:70px 24px 45px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 35%,#fffaf2 0%,var(--papel) 70%)}
-.sobrelinea,.numero{font-size:.7rem;letter-spacing:.2em;color:var(--suave);font-weight:600}
-h1{font:500 clamp(3rem,13vw,5.2rem)/1.05 'Playfair Display',serif;margin:24px 0;color:#5a4438}
-h1 em{color:var(--acento);font-weight:500}
-.fecha{letter-spacing:.12em;font-size:.8rem;color:var(--suave);margin:14px 0 34px}
+.portada{min-height:94svh;padding:70px 24px 45px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(to bottom,rgba(0,0,0,.55) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.6) 100%),url('70 sin título_20261231102342.png') center/cover no-repeat;color:#f5e9dc}
+.sobrelinea,.numero{font-size:.7rem;letter-spacing:.2em;color:#e8d9c8;font-weight:600}
+h1{font:500 clamp(3rem,13vw,5.2rem)/1.05 'Playfair Display',serif;margin:24px 0;color:#f8f0e8}
+h1 em{color:#ff9b7a;font-weight:500}
+.fecha{letter-spacing:.12em;font-size:.8rem;color:#e8d9c8;margin:14px 0 34px}
 .comenzar{color:white;background:var(--acento);padding:12px 24px;border-radius:40px;text-decoration:none;font-size:.9rem}
 .comenzar span{margin-left:8px}
-.nota-audio{font-size:.78rem;color:var(--suave);margin:34px 0 8px}
-.boton-audio{border:1px solid #b99b87;background:transparent;color:var(--tinta);padding:10px 18px;border-radius:30px;font:inherit;font-size:.82rem}
+.nota-audio{font-size:.78rem;color:#e8d9c8;margin:34px 0 8px}
+.boton-audio{border:1px solid #e0c4a8;background:transparent;color:#f5e9dc;padding:10px 18px;border-radius:30px;font:inherit;font-size:.82rem}
 main{max-width:760px;margin:auto;padding:20px 18px 60px}
 .pagina{background:#fffaf3;border:1px solid #e9dfd2;border-radius:5px;padding:clamp(26px,7vw,58px);margin:34px 0;box-shadow:0 12px 35px #5a44380c;scroll-margin-top:18px}
 .pagina p{font-size:1rem;margin:22px 0}
