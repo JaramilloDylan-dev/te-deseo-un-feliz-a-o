@@ -3,7 +3,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--papel);color:var(--tinta);font-family:'DM Sans',sans-serif;line-height:1.85}
-.portada{min-height:94svh;padding:70px 24px 45px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(to bottom,rgba(0,0,0,.55) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.6) 100%),url('70 sin título_20261231102342.png') center/cover no-repeat;color:#f5e9dc}
+.portada{min-height:94svh;padding:70px 24px 45px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(to bottom,rgba(0,0,0,.55) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.6) 100%),url('Luna.png') center/cover no-repeat;color:#f5e9dc}
 .sobrelinea,.numero{font-size:.7rem;letter-spacing:.2em;color:#e8d9c8;font-weight:600}
 h1{font:500 clamp(3rem,13vw,5.2rem)/1.05 'Playfair Display',serif;margin:24px 0;color:#f8f0e8}
 h1 em{color:#ff9b7a;font-weight:500}
